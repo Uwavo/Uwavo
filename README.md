@@ -38,28 +38,6 @@ I specialise in **local-first tools** — self-hosted, account-free where possib
 
 ---
 
-### 📦 [eBay Arb Platform](https://github.com/Uwavo/ebay-arb-platform)
-> Full-stack eBay dropshipping automation — Chrome Extension (MV3) + React Dashboard + FastAPI backend.
-
-| Feature | Detail |
-|---|---|
-| **Product sourcing** | Automated discovery and comparison |
-| **AI listing optimisation** | Smart title/description generation |
-| **1-click publishing** | Direct to eBay via DOM automation |
-| **Repricing & tracking** | Automated repricing, profit tracking, order fulfilment |
-| **Zero API required** | Pure DOM automation with human emulation |
-
-`TypeScript` `React` `FastAPI` `Chrome Extension MV3`
-
----
-
-### 📝 [NECO GCE CBT Arena](https://github.com/Uwavo/neco-gce-cbt-arena)
-> Computer-based testing practice platform.
-
-`TypeScript`
-
----
-
 ## 🛠️ Tech Stack
 
 ```
